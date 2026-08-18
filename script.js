@@ -45,7 +45,7 @@ function submitForm(event) {
     event.preventDefault();
 
     // Discord'dan aldığın Webhook URL'sini buraya yaz
-    const webhookURL = "https://discord.com/api/webhooks/1538218082764595360/wdjlxyv3mciy6RBI2n3WEXSBP9gTi1urxfk9l1MBDATZmbijgyKfK-KcGFy8v7kybFtu";
+    const webhookURL = "https://discord.com/api/webhooks/1538218079559880836/HBEULDMgtO9Aq6J1Wxhrgy4_jB-E06zM0LBn-MR_CXApN_mhqefpo6kKe9jc7dIpBrjY";
 
     const oyuncuAdi = document.getElementById("oyuncuAdi").value;
     const dcAdresi = document.getElementById("dcAdresi").value;
